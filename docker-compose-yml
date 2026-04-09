@@ -1,0 +1,8 @@
+services:
+    app:
+        build:
+        context: .
+        dockerfile: dockerfile
+    restart: unless-stopped
+    ports:
+        - "808:8080"
